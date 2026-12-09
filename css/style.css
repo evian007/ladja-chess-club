@@ -24,3 +24,12 @@ nav.hamburger{display:none;flex-basis:100%;flex-direction:column;margin-top:.5re
 nav.hamburger.open{display:flex}
 nav.hamburger a{margin:0;padding:.6rem 0;border-top:1px solid rgba(255,255,255,.2)}
 }
+.tools{display:flex;align-items:center;gap:.6rem;order:2;margin-left:1rem}
+.bar nav{order:1;margin-left:auto}
+.lang{display:flex;border:1px solid #fff;border-radius:4px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:.25rem .55rem;font:inherit;font-size:.85rem;cursor:pointer}
+.lang button.active{background:var(--accent);color:var(--dark);font-weight:bold}
+@media(max-width:700px){
+.tools{order:1;margin-left:auto}
+.bar nav{order:2}
+}

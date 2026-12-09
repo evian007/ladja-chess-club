@@ -1,2 +1,2 @@
 # ladja-chess-club
-Ladja Chess Club Repo for sharing 
+Ladja Chess Club website (static MVP). Open `index.html` in a browser.

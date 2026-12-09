@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Example Chess Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Example Chess Club</h1>
+    <nav><a href="#events">Events</a> <a href="#standings">Standings</a> <a href="#join">Join</a></nav>
+  </header>
+
+  <main>
+    <section id="events">
+      <h2>Upcoming events</h2>
+      <ul id="event-list"></ul>
+    </section>
+
+    <section id="standings">
+      <h2>Club standings</h2>
+      <table>
+        <thead><tr><th>Rank</th><th>Player</th><th>Rating</th><th>W</th><th>D</th><th>L</th></tr></thead>
+        <tbody id="standings-body"></tbody>
+      </table>
+    </section>
+
+    <section id="join">
+      <h2>Join the club</h2>
+      <p>Meetings are on Thursdays at 19:00 at the community centre. Email <a href="mailto:club@example.com">club@example.com</a> to sign up.</p>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Example Chess Club</p></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

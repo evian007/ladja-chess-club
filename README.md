@@ -4,7 +4,7 @@ The official website for the Ladja Chess Club. It shows upcoming events, club st
 
 ## Live site
 
-https://YOUR-USERNAME.github.io/chess-club/
+https://evian007.github.io/ladja-chess-club/#join
 
 ## Project structure
 
